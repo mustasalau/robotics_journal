@@ -3,7 +3,7 @@
 ### Week of 12/6 — Pathway stage: 0 (Start moving)
 
 - **Hours spent:** 2.5
-- **What I built or ran:** A Python 3.14 environment managed with uv; a Gymnasium CartPole-v1 script with rendering; hand-written control policies (not RL; nothing was learned). Repo: robotics-journal.
+- **What I built or ran:** A Python 3.14 virtual environment (venv and pip); a Gymnasium CartPole-v1 script with rendering; hand-written control policies (not RL; nothing was learned). Repo: https://github.com/mustasalau/robotics_journal
   - Random agent: ~19 steps average. Episodes end on pole angle (past about 12 deg), not cart position.
   - Policy 1, push toward the side the pole leans (uses angle only): 45.8 average over 10 episodes. All ended on pole angle.
   - Policy 2, push toward the pole's swing (uses angular velocity only): 86.2 average. Episodes now end on cart position, because the policy never looks at where the cart is.
